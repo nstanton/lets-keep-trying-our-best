@@ -167,18 +167,18 @@
     },
     {
       "event": 12,
-      "points": 10,
-      "total_points": 562,
-      "rank": 1018376,
-      "rank_sort": 1035625,
-      "overall_rank": 6731365,
-      "percentile_rank": 10,
-      "overall_rank_percentage": "60",
+      "points": 21,
+      "total_points": 573,
+      "rank": 1463412,
+      "rank_sort": 1548028,
+      "overall_rank": 6551118,
+      "percentile_rank": 15,
+      "overall_rank_percentage": "58",
       "bank": 1,
       "value": 995,
       "event_transfers": 0,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 2
     }
   ],
   "past": [
@@ -1729,8 +1729,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 38
       },
       {
         "element": 388,
@@ -1756,8 +1756,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 3,
+        "minutes": 38
       },
       {
         "element": 367,
@@ -1774,8 +1774,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 4,
+        "minutes": 90
       },
       {
         "element": 40,
@@ -1819,8 +1819,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 7,
+        "minutes": 76
       },
       {
         "element": 58,
@@ -1846,8 +1846,8 @@
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 90
       },
       {
         "element": 175,
@@ -1855,8 +1855,8 @@
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 90
       }
     ]
   },
