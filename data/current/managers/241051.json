@@ -167,18 +167,33 @@
     },
     {
       "event": 12,
-      "points": 28,
-      "total_points": 743,
-      "rank": 567157,
-      "rank_sort": 569300,
-      "overall_rank": 189894,
-      "percentile_rank": 10,
-      "overall_rank_percentage": "2",
+      "points": 83,
+      "total_points": 798,
+      "rank": 9567,
+      "rank_sort": 9592,
+      "overall_rank": 66072,
+      "percentile_rank": 1,
+      "overall_rank_percentage": "0.6",
       "bank": 17,
       "value": 1031,
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 0
+    },
+    {
+      "event": 13,
+      "points": 0,
+      "total_points": 798,
+      "rank": 10090321,
+      "rank_sort": 10119471,
+      "overall_rank": 66072,
+      "percentile_rank": 90,
+      "overall_rank_percentage": "0.6",
+      "bank": 5,
+      "value": 1034,
+      "event_transfers": 2,
+      "event_transfers_cost": 0,
+      "points_on_bench": 8
     }
   ],
   "past": [
@@ -1757,8 +1772,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 1,
-        "minutes": 38
+        "points": 6,
+        "minutes": 90
       },
       {
         "element": 112,
@@ -1766,8 +1781,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 2,
-        "minutes": 38
+        "points": 7,
+        "minutes": 90
       },
       {
         "element": 504,
@@ -1776,7 +1791,7 @@
         "is_captain": false,
         "is_vice_captain": false,
         "points": 1,
-        "minutes": 38
+        "minutes": 43
       },
       {
         "element": 115,
@@ -1784,8 +1799,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 1,
-        "minutes": 38
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 4,
@@ -1793,8 +1808,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 90
       },
       {
         "element": 124,
@@ -1802,8 +1817,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 1,
-        "minutes": 38
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 68,
@@ -1811,8 +1826,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 9,
-        "minutes": 38
+        "points": 10,
+        "minutes": 90
       },
       {
         "element": 40,
@@ -1829,8 +1844,8 @@
         "multiplier": 2,
         "is_captain": true,
         "is_vice_captain": false,
-        "points": 6,
-        "minutes": 38
+        "points": 7,
+        "minutes": 84
       },
       {
         "element": 166,
@@ -1847,8 +1862,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 9,
+        "minutes": 90
       },
       {
         "element": 385,
@@ -1883,12 +1898,167 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 1,
-        "minutes": 38
+        "points": 3,
+        "minutes": 83
+      }
+    ],
+    "13": [
+      {
+        "element": 496,
+        "position": 1,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 112,
+        "position": 2,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 115,
+        "position": 3,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 4,
+        "position": 4,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 366,
+        "position": 5,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 124,
+        "position": 6,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 68,
+        "position": 7,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 40,
+        "position": 8,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 79,
+        "position": 9,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 166,
+        "position": 10,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 411,
+        "position": 11,
+        "multiplier": 2,
+        "is_captain": true,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 385,
+        "position": 12,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 53,
+        "position": 13,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 173,
+        "position": 14,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 8,
+        "minutes": 90
+      },
+      {
+        "element": 334,
+        "position": 15,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
       }
     ]
   },
   "transfers": [
+    {
+      "element_in": 366,
+      "element_in_cost": 77,
+      "element_out": 286,
+      "element_out_cost": 52,
+      "entry": 241051,
+      "event": 13,
+      "time": "2026-12-01T18:12:30.061742Z"
+    },
+    {
+      "element_in": 173,
+      "element_in_cost": 40,
+      "element_out": 504,
+      "element_out_cost": 53,
+      "entry": 241051,
+      "event": 13,
+      "time": "2026-12-01T18:12:30.059581Z"
+    },
     {
       "element_in": 496,
       "element_in_cost": 45,
