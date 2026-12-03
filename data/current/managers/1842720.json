@@ -182,18 +182,18 @@
     },
     {
       "event": 13,
-      "points": 9,
-      "total_points": 610,
-      "rank": 114060,
-      "rank_sort": 136445,
-      "overall_rank": 6474311,
-      "percentile_rank": 5,
-      "overall_rank_percentage": "57",
+      "points": 35,
+      "total_points": 636,
+      "rank": 6926314,
+      "rank_sort": 6966024,
+      "overall_rank": 6905273,
+      "percentile_rank": 65,
+      "overall_rank_percentage": "61",
       "bank": 3,
       "value": 1004,
       "event_transfers": 0,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 5
     }
   ],
   "past": [
@@ -1905,8 +1905,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 175,
@@ -1941,8 +1941,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 4,
+        "minutes": 45
       },
       {
         "element": 40,
@@ -1950,8 +1950,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 154,
@@ -1959,8 +1959,8 @@
         "multiplier": 2,
         "is_captain": true,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 211,
@@ -1968,8 +1968,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 3,
+        "minutes": 68
       },
       {
         "element": 411,
@@ -1977,8 +1977,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": true,
-        "points": 0,
-        "minutes": 0
+        "points": 8,
+        "minutes": 90
       },
       {
         "element": 165,
@@ -1995,8 +1995,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 24
       },
       {
         "element": 497,
@@ -2022,8 +2022,8 @@
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 5,
+        "minutes": 69
       },
       {
         "element": 112,
