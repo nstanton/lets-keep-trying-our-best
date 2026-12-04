@@ -182,13 +182,13 @@
     },
     {
       "event": 13,
-      "points": 35,
-      "total_points": 636,
-      "rank": 6926314,
-      "rank_sort": 6966024,
-      "overall_rank": 6905273,
-      "percentile_rank": 65,
-      "overall_rank_percentage": "61",
+      "points": 33,
+      "total_points": 634,
+      "rank": 8047989,
+      "rank_sort": 8080466,
+      "overall_rank": 7010180,
+      "percentile_rank": 75,
+      "overall_rank_percentage": "62",
       "bank": 3,
       "value": 1004,
       "event_transfers": 0,
@@ -2032,7 +2032,7 @@
         "is_captain": false,
         "is_vice_captain": false,
         "points": 0,
-        "minutes": 0
+        "minutes": 45
       }
     ]
   },

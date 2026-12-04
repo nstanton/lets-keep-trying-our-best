@@ -22,12 +22,12 @@
         "club_badge_src": null,
         "entry": 241051,
         "entry_name": "Isak My Socks Off",
-        "event_total": 43,
+        "event_total": 46,
         "last_rank": 1,
         "player_name": "Nate Jones",
         "rank": 1,
         "rank_sort": 1,
-        "total": 841
+        "total": 844
       },
       {
         "club_badge_src": null,
@@ -75,7 +75,7 @@
       }
     ]
   },
-  "last_updated_data": "2026-12-03T05:52:27Z",
+  "last_updated_data": "2026-12-04T06:32:10Z",
   "new_entries": {
     "has_next": false,
     "page": 1,

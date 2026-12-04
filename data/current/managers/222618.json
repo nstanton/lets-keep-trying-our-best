@@ -182,18 +182,18 @@
     },
     {
       "event": 13,
-      "points": 50,
-      "total_points": 790,
-      "rank": 1694897,
-      "rank_sort": 1696181,
-      "overall_rank": 708639,
+      "points": 52,
+      "total_points": 792,
+      "rank": 1469131,
+      "rank_sort": 1470462,
+      "overall_rank": 693184,
       "percentile_rank": 15,
       "overall_rank_percentage": "6",
       "bank": 2,
       "value": 1024,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 12
+      "points_on_bench": 13
     }
   ],
   "past": [
@@ -1943,7 +1943,7 @@
         "is_captain": false,
         "is_vice_captain": false,
         "points": 0,
-        "minutes": 0
+        "minutes": 45
       },
       {
         "element": 366,
@@ -2014,8 +2014,8 @@
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 90
       },
       {
         "element": 504,
