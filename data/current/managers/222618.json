@@ -182,18 +182,33 @@
     },
     {
       "event": 13,
-      "points": 52,
-      "total_points": 792,
-      "rank": 1469131,
-      "rank_sort": 1470462,
-      "overall_rank": 693184,
+      "points": 57,
+      "total_points": 797,
+      "rank": 1208636,
+      "rank_sort": 1209808,
+      "overall_rank": 651641,
       "percentile_rank": 15,
       "overall_rank_percentage": "6",
       "bank": 2,
       "value": 1024,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 13
+      "points_on_bench": 8
+    },
+    {
+      "event": 14,
+      "points": 0,
+      "total_points": 797,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 651641,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 2,
+      "value": 1024,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "past": [
@@ -261,6 +276,11 @@
       "name": "bboost",
       "time": "2026-10-23T19:38:25.381699Z",
       "event": 9
+    },
+    {
+      "name": "freehit",
+      "time": "2026-12-02T21:52:47.940809Z",
+      "event": 14
     }
   ],
   "picks_by_event": {
@@ -1919,21 +1939,21 @@
         "minutes": 90
       },
       {
-        "element": 31,
+        "element": 362,
         "position": 2,
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 4,
+        "minutes": 90
       },
       {
-        "element": 362,
+        "element": 504,
         "position": 3,
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 4,
+        "points": 5,
         "minutes": 90
       },
       {
@@ -1955,8 +1975,17 @@
         "minutes": 90
       },
       {
-        "element": 480,
+        "element": 368,
         "position": 6,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 2,
+        "minutes": 90
+      },
+      {
+        "element": 480,
+        "position": 7,
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": true,
@@ -1965,15 +1994,6 @@
       },
       {
         "element": 154,
-        "position": 7,
-        "multiplier": 1,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "points": 2,
-        "minutes": 90
-      },
-      {
-        "element": 368,
         "position": 8,
         "multiplier": 1,
         "is_captain": false,
@@ -2018,13 +2038,13 @@
         "minutes": 90
       },
       {
-        "element": 504,
+        "element": 31,
         "position": 13,
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 5,
-        "minutes": 90
+        "points": 0,
+        "minutes": 0
       },
       {
         "element": 115,
@@ -2044,9 +2064,299 @@
         "points": 2,
         "minutes": 90
       }
+    ],
+    "14": [
+      {
+        "element": 597,
+        "position": 1,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 60,
+        "position": 2,
+        "multiplier": 2,
+        "is_captain": true,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 330,
+        "position": 3,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 566,
+        "position": 4,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 334,
+        "position": 5,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 366,
+        "position": 6,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 2,
+        "minutes": 82
+      },
+      {
+        "element": 453,
+        "position": 7,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 68,
+        "position": 8,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 426,
+        "position": 9,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 411,
+        "position": 10,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 346,
+        "position": 11,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 567,
+        "position": 12,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 183,
+        "position": 13,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 356,
+        "position": 14,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 1,
+        "minutes": 90
+      },
+      {
+        "element": 664,
+        "position": 15,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      }
     ]
   },
   "transfers": [
+    {
+      "element_in": 664,
+      "element_in_cost": 45,
+      "element_out": 272,
+      "element_out_cost": 42,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-05T00:12:21.350553Z"
+    },
+    {
+      "element_in": 567,
+      "element_in_cost": 50,
+      "element_out": 1,
+      "element_out_cost": 61,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-04T13:40:14.122378Z"
+    },
+    {
+      "element_in": 356,
+      "element_in_cost": 65,
+      "element_out": 449,
+      "element_out_cost": 51,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-04T13:40:14.122208Z"
+    },
+    {
+      "element_in": 330,
+      "element_in_cost": 49,
+      "element_out": 598,
+      "element_out_cost": 45,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-04T04:41:33.870659Z"
+    },
+    {
+      "element_in": 426,
+      "element_in_cost": 116,
+      "element_out": 368,
+      "element_out_cost": 68,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-03T11:38:57.443303Z"
+    },
+    {
+      "element_in": 272,
+      "element_in_cost": 43,
+      "element_out": 166,
+      "element_out_cost": 70,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-03T11:38:57.443188Z"
+    },
+    {
+      "element_in": 449,
+      "element_in_cost": 51,
+      "element_out": 356,
+      "element_out_cost": 64,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-03T11:38:57.443015Z"
+    },
+    {
+      "element_in": 598,
+      "element_in_cost": 45,
+      "element_out": 504,
+      "element_out_cost": 53,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:05:25.263114Z"
+    },
+    {
+      "element_in": 597,
+      "element_in_cost": 51,
+      "element_out": 250,
+      "element_out_cost": 45,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406823Z"
+    },
+    {
+      "element_in": 453,
+      "element_in_cost": 61,
+      "element_out": 290,
+      "element_out_cost": 45,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406724Z"
+    },
+    {
+      "element_in": 356,
+      "element_in_cost": 64,
+      "element_out": 362,
+      "element_out_cost": 51,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406623Z"
+    },
+    {
+      "element_in": 183,
+      "element_in_cost": 50,
+      "element_out": 480,
+      "element_out_cost": 79,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406519Z"
+    },
+    {
+      "element_in": 68,
+      "element_in_cost": 69,
+      "element_out": 154,
+      "element_out_cost": 97,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406408Z"
+    },
+    {
+      "element_in": 346,
+      "element_in_cost": 61,
+      "element_out": 295,
+      "element_out_cost": 55,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406304Z"
+    },
+    {
+      "element_in": 334,
+      "element_in_cost": 52,
+      "element_out": 112,
+      "element_out_cost": 51,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406198Z"
+    },
+    {
+      "element_in": 566,
+      "element_in_cost": 51,
+      "element_out": 115,
+      "element_out_cost": 55,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.406084Z"
+    },
+    {
+      "element_in": 60,
+      "element_in_cost": 57,
+      "element_out": 31,
+      "element_out_cost": 47,
+      "entry": 222618,
+      "event": 14,
+      "time": "2026-12-02T22:03:15.405920Z"
+    },
     {
       "element_in": 368,
       "element_in_cost": 68,
