@@ -31,10 +31,10 @@ updates:
       - dependency-name: "typescript"
         update-types:
           - "version-update:semver-major"
-      # Keep the type definitions aligned with the Node 22 runtime.
+      # Keep the type definitions aligned with the Node 26 runtime.
       - dependency-name: "@types/node"
         versions:
-          - ">=23"
+          - ">=27"
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
