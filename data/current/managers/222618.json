@@ -212,18 +212,18 @@
     },
     {
       "event": 15,
-      "points": 63,
-      "total_points": 911,
-      "rank": 2881711,
-      "rank_sort": 2884398,
-      "overall_rank": 576327,
-      "percentile_rank": 30,
+      "points": 67,
+      "total_points": 915,
+      "rank": 2757709,
+      "rank_sort": 2760454,
+      "overall_rank": 581581,
+      "percentile_rank": 25,
       "overall_rank_percentage": "5",
       "bank": 2,
       "value": 1027,
       "event_transfers": 0,
       "event_transfers_cost": 0,
-      "points_on_bench": 8
+      "points_on_bench": 4
     }
   ],
   "past": [
@@ -2228,22 +2228,22 @@
         "minutes": 90
       },
       {
-        "element": 362,
+        "element": 115,
         "position": 2,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "points": 2,
+        "minutes": 90
+      },
+      {
+        "element": 362,
+        "position": 3,
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
         "points": 8,
         "minutes": 90
-      },
-      {
-        "element": 112,
-        "position": 3,
-        "multiplier": 1,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
       },
       {
         "element": 504,
@@ -2255,16 +2255,16 @@
         "minutes": 90
       },
       {
-        "element": 115,
+        "element": 366,
         "position": 5,
         "multiplier": 1,
         "is_captain": false,
-        "is_vice_captain": true,
-        "points": 2,
+        "is_vice_captain": false,
+        "points": 3,
         "minutes": 90
       },
       {
-        "element": 366,
+        "element": 368,
         "position": 6,
         "multiplier": 1,
         "is_captain": false,
@@ -2282,22 +2282,22 @@
         "minutes": 90
       },
       {
-        "element": 368,
-        "position": 8,
-        "multiplier": 1,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "points": 3,
-        "minutes": 90
-      },
-      {
         "element": 154,
-        "position": 9,
+        "position": 8,
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
         "points": 7,
         "minutes": 90
+      },
+      {
+        "element": 295,
+        "position": 9,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 4,
+        "minutes": 55
       },
       {
         "element": 411,
@@ -2327,13 +2327,13 @@
         "minutes": 90
       },
       {
-        "element": 295,
+        "element": 112,
         "position": 13,
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 4,
-        "minutes": 55
+        "points": 0,
+        "minutes": 0
       },
       {
         "element": 290,
