@@ -224,6 +224,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 4
+    },
+    {
+      "event": 16,
+      "points": 40,
+      "total_points": 955,
+      "rank": 5314585,
+      "rank_sort": 5315414,
+      "overall_rank": 805409,
+      "percentile_rank": 50,
+      "overall_rank_percentage": "7",
+      "bank": 9,
+      "value": 1025,
+      "event_transfers": 2,
+      "event_transfers_cost": 0,
+      "points_on_bench": 9
     }
   ],
   "past": [
@@ -2353,9 +2368,164 @@
         "points": 0,
         "minutes": 0
       }
+    ],
+    "16": [
+      {
+        "element": 1,
+        "position": 1,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 362,
+        "position": 2,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 3,
+        "minutes": 90
+      },
+      {
+        "element": 504,
+        "position": 3,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 115,
+        "position": 4,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 598,
+        "position": 5,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 5,
+        "minutes": 90
+      },
+      {
+        "element": 366,
+        "position": 6,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 6,
+        "minutes": 90
+      },
+      {
+        "element": 480,
+        "position": 7,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 15,
+        "position": 8,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 154,
+        "position": 9,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 411,
+        "position": 10,
+        "multiplier": 2,
+        "is_captain": true,
+        "is_vice_captain": false,
+        "points": 13,
+        "minutes": 90
+      },
+      {
+        "element": 166,
+        "position": 11,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 250,
+        "position": 12,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 7,
+        "minutes": 90
+      },
+      {
+        "element": 290,
+        "position": 13,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 2,
+        "minutes": 90
+      },
+      {
+        "element": 31,
+        "position": 14,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 295,
+        "position": 15,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      }
     ]
   },
   "transfers": [
+    {
+      "element_in": 598,
+      "element_in_cost": 45,
+      "element_out": 112,
+      "element_out_cost": 51,
+      "entry": 222618,
+      "event": 16,
+      "time": "2026-12-19T04:16:37.599912Z"
+    },
+    {
+      "element_in": 15,
+      "element_in_cost": 67,
+      "element_out": 368,
+      "element_out_cost": 68,
+      "entry": 222618,
+      "event": 16,
+      "time": "2026-12-19T04:16:37.595807Z"
+    },
     {
       "element_in": 664,
       "element_in_cost": 45,

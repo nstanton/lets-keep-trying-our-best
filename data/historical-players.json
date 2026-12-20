@@ -8270,7 +8270,12 @@
         {
           "web_name": "Tzolakis",
           "total_points": 84,
-          "points_per_game": 5.6
+          "points_per_game": 5.2
+        },
+        {
+          "web_name": "Trafford",
+          "total_points": 83,
+          "points_per_game": 5.2
         },
         {
           "web_name": "Verbruggen",
@@ -8278,29 +8283,24 @@
           "points_per_game": 5.5
         },
         {
-          "web_name": "Trafford",
-          "total_points": 77,
-          "points_per_game": 5.1
-        },
-        {
           "web_name": "Raya",
           "total_points": 70,
           "points_per_game": 4.7
         },
         {
-          "web_name": "Kelleher",
-          "total_points": 67,
-          "points_per_game": 4.5
+          "web_name": "A.Becker",
+          "total_points": 66,
+          "points_per_game": 4.1
         },
         {
-          "web_name": "A.Becker",
+          "web_name": "Kelleher",
           "total_points": 63,
-          "points_per_game": 4.2
+          "points_per_game": 3.9
         },
         {
           "web_name": "Kinsky",
-          "total_points": 59,
-          "points_per_game": 3.9
+          "total_points": 61,
+          "points_per_game": 3.8
         },
         {
           "web_name": "Roefs",
@@ -8308,9 +8308,24 @@
           "points_per_game": 3.8
         },
         {
+          "web_name": "Leno",
+          "total_points": 54,
+          "points_per_game": 3.4
+        },
+        {
           "web_name": "Horníček",
-          "total_points": 52,
-          "points_per_game": 3.5
+          "total_points": 54,
+          "points_per_game": 3.4
+        },
+        {
+          "web_name": "Petrović",
+          "total_points": 49,
+          "points_per_game": 3.1
+        },
+        {
+          "web_name": "Donnarumma",
+          "total_points": 49,
+          "points_per_game": 3.1
         },
         {
           "web_name": "Suzuki",
@@ -8318,29 +8333,14 @@
           "points_per_game": 3.4
         },
         {
-          "web_name": "Petrović",
-          "total_points": 47,
-          "points_per_game": 3.1
-        },
-        {
           "web_name": "Pickford",
           "total_points": 47,
           "points_per_game": 3.1
         },
         {
-          "web_name": "Leno",
-          "total_points": 47,
-          "points_per_game": 3.1
-        },
-        {
-          "web_name": "Donnarumma",
-          "total_points": 46,
-          "points_per_game": 3.1
-        },
-        {
           "web_name": "Rushworth",
-          "total_points": 38,
-          "points_per_game": 2.5
+          "total_points": 42,
+          "points_per_game": 2.6
         },
         {
           "web_name": "Sels",
@@ -8410,54 +8410,64 @@
           "points_per_game": 5.9
         },
         {
+          "web_name": "Muharemović",
+          "total_points": 85,
+          "points_per_game": 5.3
+        },
+        {
           "web_name": "Gabriel",
           "total_points": 82,
           "points_per_game": 5.5
         },
         {
-          "web_name": "Muharemović",
-          "total_points": 79,
-          "points_per_game": 5.3
-        },
-        {
           "web_name": "Hill",
-          "total_points": 77,
+          "total_points": 82,
           "points_per_game": 5.1
         },
         {
           "web_name": "Bogle",
-          "total_points": 75,
-          "points_per_game": 5.4
-        },
-        {
-          "web_name": "Ajayi",
-          "total_points": 72,
-          "points_per_game": 4.8
-        },
-        {
-          "web_name": "Van Hecke",
-          "total_points": 72,
-          "points_per_game": 5.1
+          "total_points": 82,
+          "points_per_game": 5.5
         },
         {
           "web_name": "Hall",
-          "total_points": 71,
-          "points_per_game": 4.7
+          "total_points": 78,
+          "points_per_game": 4.9
+        },
+        {
+          "web_name": "Van Hecke",
+          "total_points": 75,
+          "points_per_game": 5
+        },
+        {
+          "web_name": "Silva",
+          "total_points": 74,
+          "points_per_game": 4.6
         },
         {
           "web_name": "Justin",
+          "total_points": 74,
+          "points_per_game": 4.6
+        },
+        {
+          "web_name": "Ajayi",
+          "total_points": 73,
+          "points_per_game": 4.6
+        },
+        {
+          "web_name": "Jacquet",
+          "total_points": 70,
+          "points_per_game": 4.4
+        },
+        {
+          "web_name": "Ajer",
           "total_points": 68,
           "points_per_game": 4.5
         },
         {
-          "web_name": "Jacquet",
-          "total_points": 67,
-          "points_per_game": 4.5
-        },
-        {
-          "web_name": "Ajer",
+          "web_name": "Gvardiol",
           "total_points": 66,
-          "points_per_game": 4.7
+          "points_per_game": 4.1
         },
         {
           "web_name": "Calafiori",
@@ -8465,14 +8475,14 @@
           "points_per_game": 4.6
         },
         {
-          "web_name": "Silva",
+          "web_name": "Mendy",
           "total_points": 64,
-          "points_per_game": 4.3
+          "points_per_game": 4.9
         },
         {
           "web_name": "Araujo",
-          "total_points": 63,
-          "points_per_game": 4.2
+          "total_points": 64,
+          "points_per_game": 4
         },
         {
           "web_name": "Konsa",
@@ -8485,24 +8495,24 @@
           "points_per_game": 4.4
         },
         {
-          "web_name": "Mendy",
-          "total_points": 61,
-          "points_per_game": 5.1
-        },
-        {
-          "web_name": "Gvardiol",
-          "total_points": 61,
-          "points_per_game": 4.1
-        },
-        {
           "web_name": "Kayode",
+          "total_points": 59,
+          "points_per_game": 3.7
+        },
+        {
+          "web_name": "Robertson",
           "total_points": 59,
           "points_per_game": 3.9
         },
         {
-          "web_name": "Robertson",
-          "total_points": 57,
+          "web_name": "Elvedi",
+          "total_points": 58,
           "points_per_game": 4.1
+        },
+        {
+          "web_name": "Gudmundsson",
+          "total_points": 56,
+          "points_per_game": 4.3
         },
         {
           "web_name": "Virgil",
@@ -8513,6 +8523,11 @@
           "web_name": "Tarkowski",
           "total_points": 55,
           "points_per_game": 4.6
+        },
+        {
+          "web_name": "Guéhi",
+          "total_points": 55,
+          "points_per_game": 3.7
         },
         {
           "web_name": "Hume",
@@ -8526,16 +8541,6 @@
         },
         {
           "web_name": "Egan",
-          "total_points": 53,
-          "points_per_game": 4.1
-        },
-        {
-          "web_name": "Elvedi",
-          "total_points": 53,
-          "points_per_game": 4.1
-        },
-        {
-          "web_name": "Guéhi",
           "total_points": 53,
           "points_per_game": 3.8
         },
@@ -8555,9 +8560,14 @@
           "points_per_game": 5.8
         },
         {
-          "web_name": "Gudmundsson",
+          "web_name": "Thomas",
           "total_points": 50,
-          "points_per_game": 4.2
+          "points_per_game": 3.6
+        },
+        {
+          "web_name": "Thiaw",
+          "total_points": 50,
+          "points_per_game": 3.3
         },
         {
           "web_name": "F.Kadıoğlu",
@@ -8570,14 +8580,19 @@
           "points_per_game": 3.5
         },
         {
+          "web_name": "Castagne",
+          "total_points": 49,
+          "points_per_game": 3.8
+        },
+        {
           "web_name": "Giles",
           "total_points": 49,
           "points_per_game": 3.3
         },
         {
-          "web_name": "Thiaw",
+          "web_name": "Truffert",
           "total_points": 48,
-          "points_per_game": 3.4
+          "points_per_game": 3
         },
         {
           "web_name": "O'Nien",
@@ -8585,19 +8600,14 @@
           "points_per_game": 4.8
         },
         {
-          "web_name": "Castagne",
-          "total_points": 47,
-          "points_per_game": 3.9
+          "web_name": "Smith",
+          "total_points": 45,
+          "points_per_game": 2.8
         },
         {
-          "web_name": "Truffert",
-          "total_points": 46,
-          "points_per_game": 3.1
-        },
-        {
-          "web_name": "Thomas",
-          "total_points": 46,
-          "points_per_game": 3.5
+          "web_name": "Bassey",
+          "total_points": 45,
+          "points_per_game": 3
         },
         {
           "web_name": "N.Williams",
@@ -8605,12 +8615,22 @@
           "points_per_game": 3
         },
         {
-          "web_name": "Robinson",
-          "total_points": 43,
-          "points_per_game": 3.1
+          "web_name": "Affengruber",
+          "total_points": 44,
+          "points_per_game": 3.4
         },
         {
           "web_name": "Kerkez",
+          "total_points": 44,
+          "points_per_game": 2.8
+        },
+        {
+          "web_name": "Van de Ven",
+          "total_points": 44,
+          "points_per_game": 3.1
+        },
+        {
+          "web_name": "Pinnock",
           "total_points": 43,
           "points_per_game": 2.9
         },
@@ -8620,14 +8640,9 @@
           "points_per_game": 4.2
         },
         {
-          "web_name": "Bassey",
-          "total_points": 42,
-          "points_per_game": 3
-        },
-        {
-          "web_name": "Affengruber",
-          "total_points": 42,
-          "points_per_game": 3.5
+          "web_name": "Coyle",
+          "total_points": 41,
+          "points_per_game": 2.7
         },
         {
           "web_name": "Davis",
@@ -8635,29 +8650,19 @@
           "points_per_game": 2.7
         },
         {
-          "web_name": "Van de Ven",
-          "total_points": 41,
-          "points_per_game": 3.2
-        },
-        {
           "web_name": "Reinildo",
           "total_points": 41,
           "points_per_game": 2.9
         },
         {
-          "web_name": "Coyle",
+          "web_name": "Robinson",
           "total_points": 40,
-          "points_per_game": 2.9
-        },
-        {
-          "web_name": "Smith",
-          "total_points": 39,
-          "points_per_game": 2.6
+          "points_per_game": 2.7
         },
         {
           "web_name": "Van den Berg",
           "total_points": 39,
-          "points_per_game": 4.3
+          "points_per_game": 3.9
         },
         {
           "web_name": "Acheampong",
@@ -8665,19 +8670,24 @@
           "points_per_game": 3
         },
         {
-          "web_name": "Pinnock",
-          "total_points": 39,
-          "points_per_game": 2.8
-        },
-        {
           "web_name": "O'Shea",
           "total_points": 39,
           "points_per_game": 2.6
         },
         {
+          "web_name": "Rúben",
+          "total_points": 39,
+          "points_per_game": 2.8
+        },
+        {
           "web_name": "Colwill",
           "total_points": 38,
           "points_per_game": 2.7
+        },
+        {
+          "web_name": "Mfuni",
+          "total_points": 38,
+          "points_per_game": 3.5
         },
         {
           "web_name": "Richards",
@@ -8695,29 +8705,24 @@
           "points_per_game": 2.8
         },
         {
+          "web_name": "Burn",
+          "total_points": 36,
+          "points_per_game": 3.3
+        },
+        {
           "web_name": "Ouattara",
           "total_points": 35,
           "points_per_game": 2.3
         },
         {
-          "web_name": "Mfuni",
-          "total_points": 34,
-          "points_per_game": 3.4
-        },
-        {
           "web_name": "Matheus N.",
-          "total_points": 34,
-          "points_per_game": 3.4
+          "total_points": 35,
+          "points_per_game": 3.2
         },
         {
-          "web_name": "Rúben",
+          "web_name": "Khusanov",
           "total_points": 34,
-          "points_per_game": 2.6
-        },
-        {
-          "web_name": "Burn",
-          "total_points": 33,
-          "points_per_game": 3.3
+          "points_per_game": 2.8
         },
         {
           "web_name": "Lindelöf",
@@ -8730,14 +8735,24 @@
           "points_per_game": 2.5
         },
         {
-          "web_name": "Khusanov",
-          "total_points": 32,
-          "points_per_game": 2.9
-        },
-        {
           "web_name": "Muñoz",
           "total_points": 32,
           "points_per_game": 2.3
+        },
+        {
+          "web_name": "van Ewijk",
+          "total_points": 31,
+          "points_per_game": 2.1
+        },
+        {
+          "web_name": "O'Reilly",
+          "total_points": 31,
+          "points_per_game": 2.4
+        },
+        {
+          "web_name": "Pedro Porro",
+          "total_points": 31,
+          "points_per_game": 2.8
         },
         {
           "web_name": "Costinha",
@@ -8745,19 +8760,9 @@
           "points_per_game": 2.3
         },
         {
-          "web_name": "O'Reilly",
-          "total_points": 30,
-          "points_per_game": 2.5
-        },
-        {
           "web_name": "Dedić",
           "total_points": 30,
           "points_per_game": 2.5
-        },
-        {
-          "web_name": "Pedro Porro",
-          "total_points": 30,
-          "points_per_game": 3
         },
         {
           "web_name": "Maatsen",
@@ -8765,24 +8770,19 @@
           "points_per_game": 2.4
         },
         {
-          "web_name": "van Ewijk",
-          "total_points": 29,
-          "points_per_game": 2.1
-        },
-        {
           "web_name": "O'Brien",
           "total_points": 29,
           "points_per_game": 3.2
         },
         {
+          "web_name": "Botman",
+          "total_points": 29,
+          "points_per_game": 2.9
+        },
+        {
           "web_name": "Maitland-Niles",
           "total_points": 28,
           "points_per_game": 4.7
-        },
-        {
-          "web_name": "Botman",
-          "total_points": 28,
-          "points_per_game": 3.1
         },
         {
           "web_name": "Hato",
@@ -8793,6 +8793,11 @@
           "web_name": "Khalaili",
           "total_points": 25,
           "points_per_game": 1.7
+        },
+        {
+          "web_name": "Tete",
+          "total_points": 25,
+          "points_per_game": 2.3
         },
         {
           "web_name": "Diop",
@@ -8823,11 +8828,6 @@
           "web_name": "Lacroix",
           "total_points": 24,
           "points_per_game": 3
-        },
-        {
-          "web_name": "Tete",
-          "total_points": 24,
-          "points_per_game": 2.4
         },
         {
           "web_name": "Meunier",
@@ -8890,14 +8890,14 @@
           "points_per_game": 2.6
         },
         {
+          "web_name": "Udogie",
+          "total_points": 21,
+          "points_per_game": 2.1
+        },
+        {
           "web_name": "Struijk",
           "total_points": 20,
           "points_per_game": 2.5
-        },
-        {
-          "web_name": "Udogie",
-          "total_points": 20,
-          "points_per_game": 2.2
         },
         {
           "web_name": "Palestra",
@@ -8910,14 +8910,14 @@
           "points_per_game": 2.7
         },
         {
+          "web_name": "Herrington",
+          "total_points": 16,
+          "points_per_game": 1.5
+        },
+        {
           "web_name": "Milenković",
           "total_points": 16,
           "points_per_game": 2
-        },
-        {
-          "web_name": "Herrington",
-          "total_points": 15,
-          "points_per_game": 1.5
         },
         {
           "web_name": "Chilwell",
@@ -8932,7 +8932,7 @@
         {
           "web_name": "Norton-Cuffy",
           "total_points": 14,
-          "points_per_game": 1.3
+          "points_per_game": 1.2
         },
         {
           "web_name": "Livramento",
@@ -8953,6 +8953,11 @@
           "web_name": "Mosquera",
           "total_points": 12,
           "points_per_game": 6
+        },
+        {
+          "web_name": "Diouf",
+          "total_points": 12,
+          "points_per_game": 1
         },
         {
           "web_name": "Wieffer",
@@ -8985,17 +8990,17 @@
           "points_per_game": 2.8
         },
         {
-          "web_name": "Diouf",
-          "total_points": 11,
-          "points_per_game": 1
-        },
-        {
           "web_name": "Hadjam",
           "total_points": 11,
           "points_per_game": 1.8
         },
         {
           "web_name": "Mingueza",
+          "total_points": 11,
+          "points_per_game": 1.6
+        },
+        {
+          "web_name": "Gomez",
           "total_points": 11,
           "points_per_game": 1.6
         },
@@ -9008,11 +9013,6 @@
           "web_name": "Rodon",
           "total_points": 10,
           "points_per_game": 2
-        },
-        {
-          "web_name": "Gomez",
-          "total_points": 10,
-          "points_per_game": 1.7
         },
         {
           "web_name": "Martinez",
@@ -9040,9 +9040,19 @@
           "points_per_game": 1.1
         },
         {
+          "web_name": "Bard",
+          "total_points": 8,
+          "points_per_game": 1.3
+        },
+        {
           "web_name": "Davies",
           "total_points": 8,
           "points_per_game": 4
+        },
+        {
+          "web_name": "Diakité",
+          "total_points": 7,
+          "points_per_game": 1
         },
         {
           "web_name": "Greaves",
@@ -9050,9 +9060,9 @@
           "points_per_game": 0.9
         },
         {
-          "web_name": "Bard",
+          "web_name": "Frimpong",
           "total_points": 7,
-          "points_per_game": 1.4
+          "points_per_game": 0.7
         },
         {
           "web_name": "De Ligt",
@@ -9065,14 +9075,9 @@
           "points_per_game": 1.5
         },
         {
-          "web_name": "Diakité",
+          "web_name": "Amenda",
           "total_points": 6,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "Frimpong",
-          "total_points": 6,
-          "points_per_game": 0.7
+          "points_per_game": 1.2
         },
         {
           "web_name": "Tsimikas",
@@ -9100,14 +9105,9 @@
           "points_per_game": 0.6
         },
         {
-          "web_name": "Amenda",
-          "total_points": 4,
-          "points_per_game": 1
-        },
-        {
           "web_name": "Andersen",
           "total_points": 4,
-          "points_per_game": 1
+          "points_per_game": 0.8
         },
         {
           "web_name": "James",
@@ -9130,17 +9130,17 @@
           "points_per_game": 1.5
         },
         {
+          "web_name": "McNair",
+          "total_points": 3,
+          "points_per_game": 1
+        },
+        {
           "web_name": "Tosin",
           "total_points": 3,
           "points_per_game": 1
         },
         {
           "web_name": "Drameh",
-          "total_points": 2,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "McNair",
           "total_points": 2,
           "points_per_game": 1
         },
@@ -9217,24 +9217,24 @@
       ],
       "MID": [
         {
+          "web_name": "Barnes",
+          "total_points": 98,
+          "points_per_game": 6.1
+        },
+        {
           "web_name": "Groß",
           "total_points": 92,
           "points_per_game": 6.1
         },
         {
           "web_name": "Wirtz",
-          "total_points": 82,
+          "total_points": 88,
           "points_per_game": 5.5
         },
         {
           "web_name": "Tavernier",
-          "total_points": 81,
-          "points_per_game": 5.4
-        },
-        {
-          "web_name": "Barnes",
-          "total_points": 80,
-          "points_per_game": 5.3
+          "total_points": 84,
+          "points_per_game": 5.2
         },
         {
           "web_name": "Ødegaard",
@@ -9247,22 +9247,22 @@
           "points_per_game": 4.9
         },
         {
+          "web_name": "Lewis-Potter",
+          "total_points": 73,
+          "points_per_game": 4.6
+        },
+        {
           "web_name": "Gomez",
           "total_points": 73,
           "points_per_game": 4.9
         },
         {
-          "web_name": "Lewis-Potter",
-          "total_points": 71,
-          "points_per_game": 4.7
+          "web_name": "Rudoni",
+          "total_points": 73,
+          "points_per_game": 4.6
         },
         {
           "web_name": "Neto",
-          "total_points": 71,
-          "points_per_game": 4.7
-        },
-        {
-          "web_name": "Rudoni",
           "total_points": 71,
           "points_per_game": 4.7
         },
@@ -9278,8 +9278,13 @@
         },
         {
           "web_name": "Belloumi",
+          "total_points": 70,
+          "points_per_game": 4.7
+        },
+        {
+          "web_name": "O.Dango",
           "total_points": 68,
-          "points_per_game": 4.9
+          "points_per_game": 4.2
         },
         {
           "web_name": "Gibbs-White",
@@ -9307,14 +9312,19 @@
           "points_per_game": 4.4
         },
         {
-          "web_name": "O.Dango",
-          "total_points": 61,
-          "points_per_game": 4.1
+          "web_name": "Cherki",
+          "total_points": 60,
+          "points_per_game": 4.6
         },
         {
           "web_name": "Mbeumo",
           "total_points": 60,
           "points_per_game": 4
+        },
+        {
+          "web_name": "Janelt",
+          "total_points": 59,
+          "points_per_game": 3.9
         },
         {
           "web_name": "Alysson",
@@ -9327,14 +9337,29 @@
           "points_per_game": 4.1
         },
         {
-          "web_name": "Janelt",
-          "total_points": 57,
-          "points_per_game": 4.1
+          "web_name": "Gakpo",
+          "total_points": 58,
+          "points_per_game": 5.8
         },
         {
-          "web_name": "Cherki",
+          "web_name": "Anderson",
+          "total_points": 58,
+          "points_per_game": 3.6
+        },
+        {
+          "web_name": "Schade",
           "total_points": 57,
-          "points_per_game": 4.8
+          "points_per_game": 3.6
+        },
+        {
+          "web_name": "Ampadu",
+          "total_points": 57,
+          "points_per_game": 3.6
+        },
+        {
+          "web_name": "Szoboszlai",
+          "total_points": 57,
+          "points_per_game": 4.1
         },
         {
           "web_name": "McGinn",
@@ -9342,7 +9367,7 @@
           "points_per_game": 3.7
         },
         {
-          "web_name": "Schade",
+          "web_name": "Anthony",
           "total_points": 56,
           "points_per_game": 3.7
         },
@@ -9352,29 +9377,24 @@
           "points_per_game": 4
         },
         {
-          "web_name": "Ampadu",
-          "total_points": 55,
-          "points_per_game": 3.7
-        },
-        {
-          "web_name": "Szoboszlai",
-          "total_points": 55,
-          "points_per_game": 4.2
-        },
-        {
-          "web_name": "Anthony",
-          "total_points": 54,
-          "points_per_game": 3.9
-        },
-        {
           "web_name": "Ndiaye",
-          "total_points": 53,
+          "total_points": 56,
           "points_per_game": 3.5
         },
         {
-          "web_name": "Anderson",
-          "total_points": 53,
-          "points_per_game": 3.5
+          "web_name": "Enzo",
+          "total_points": 54,
+          "points_per_game": 3.6
+        },
+        {
+          "web_name": "Kluivert",
+          "total_points": 52,
+          "points_per_game": 4
+        },
+        {
+          "web_name": "Iwobi",
+          "total_points": 51,
+          "points_per_game": 3.2
         },
         {
           "web_name": "Enciso",
@@ -9382,14 +9402,19 @@
           "points_per_game": 3.4
         },
         {
-          "web_name": "Kluivert",
-          "total_points": 50,
-          "points_per_game": 4.2
-        },
-        {
           "web_name": "King",
           "total_points": 50,
           "points_per_game": 3.6
+        },
+        {
+          "web_name": "Slater",
+          "total_points": 50,
+          "points_per_game": 3.1
+        },
+        {
+          "web_name": "Kudus",
+          "total_points": 50,
+          "points_per_game": 3.3
         },
         {
           "web_name": "E.Le Fée",
@@ -9407,24 +9432,24 @@
           "points_per_game": 3.8
         },
         {
-          "web_name": "Iwobi",
-          "total_points": 48,
-          "points_per_game": 3.2
-        },
-        {
-          "web_name": "Slater",
-          "total_points": 48,
-          "points_per_game": 3.2
-        },
-        {
-          "web_name": "Enzo",
-          "total_points": 48,
-          "points_per_game": 3.4
-        },
-        {
           "web_name": "Schlager",
           "total_points": 48,
           "points_per_game": 3.2
+        },
+        {
+          "web_name": "Adams",
+          "total_points": 47,
+          "points_per_game": 2.9
+        },
+        {
+          "web_name": "M.Sangaré",
+          "total_points": 47,
+          "points_per_game": 2.9
+        },
+        {
+          "web_name": "Willock",
+          "total_points": 47,
+          "points_per_game": 3.1
         },
         {
           "web_name": "Bruno G.",
@@ -9442,21 +9467,6 @@
           "points_per_game": 3.3
         },
         {
-          "web_name": "Willock",
-          "total_points": 46,
-          "points_per_game": 3.3
-        },
-        {
-          "web_name": "Kudus",
-          "total_points": 46,
-          "points_per_game": 3.3
-        },
-        {
-          "web_name": "M.Sangaré",
-          "total_points": 45,
-          "points_per_game": 3
-        },
-        {
           "web_name": "Wharton",
           "total_points": 45,
           "points_per_game": 3
@@ -9467,14 +9477,39 @@
           "points_per_game": 3.2
         },
         {
-          "web_name": "Gakpo",
-          "total_points": 43,
-          "points_per_game": 4.8
+          "web_name": "Maddison",
+          "total_points": 45,
+          "points_per_game": 4.1
         },
         {
           "web_name": "Munoz",
-          "total_points": 43,
+          "total_points": 44,
+          "points_per_game": 2.9
+        },
+        {
+          "web_name": "Doku",
+          "total_points": 44,
+          "points_per_game": 3.7
+        },
+        {
+          "web_name": "Tonali",
+          "total_points": 44,
           "points_per_game": 3.1
+        },
+        {
+          "web_name": "Rayan",
+          "total_points": 43,
+          "points_per_game": 2.7
+        },
+        {
+          "web_name": "Charles",
+          "total_points": 43,
+          "points_per_game": 2.7
+        },
+        {
+          "web_name": "Semenyo",
+          "total_points": 43,
+          "points_per_game": 3.9
         },
         {
           "web_name": "Buendía",
@@ -9482,24 +9517,14 @@
           "points_per_game": 3.2
         },
         {
-          "web_name": "Rayan",
-          "total_points": 42,
-          "points_per_game": 2.8
-        },
-        {
           "web_name": "Garner",
           "total_points": 42,
           "points_per_game": 2.8
         },
         {
-          "web_name": "Charles",
+          "web_name": "Barcola",
           "total_points": 42,
-          "points_per_game": 2.8
-        },
-        {
-          "web_name": "Semenyo",
-          "total_points": 42,
-          "points_per_game": 4.2
+          "points_per_game": 3.2
         },
         {
           "web_name": "Mainoo",
@@ -9507,14 +9532,9 @@
           "points_per_game": 3.5
         },
         {
-          "web_name": "Tonali",
-          "total_points": 42,
-          "points_per_game": 3.2
-        },
-        {
-          "web_name": "Adams",
+          "web_name": "Scott",
           "total_points": 41,
-          "points_per_game": 2.7
+          "points_per_game": 3.7
         },
         {
           "web_name": "Bobb",
@@ -9522,19 +9542,24 @@
           "points_per_game": 3.7
         },
         {
-          "web_name": "Doku",
+          "web_name": "Tanaka",
           "total_points": 41,
-          "points_per_game": 3.7
+          "points_per_game": 2.7
+        },
+        {
+          "web_name": "Mac Allister",
+          "total_points": 41,
+          "points_per_game": 2.7
+        },
+        {
+          "web_name": "J.Murphy",
+          "total_points": 41,
+          "points_per_game": 2.7
         },
         {
           "web_name": "Gomes",
           "total_points": 40,
           "points_per_game": 3.6
-        },
-        {
-          "web_name": "Scott",
-          "total_points": 40,
-          "points_per_game": 4
         },
         {
           "web_name": "Madueke",
@@ -9547,7 +9572,17 @@
           "points_per_game": 3.5
         },
         {
-          "web_name": "Tanaka",
+          "web_name": "Berge",
+          "total_points": 39,
+          "points_per_game": 2.4
+        },
+        {
+          "web_name": "Sakamoto",
+          "total_points": 38,
+          "points_per_game": 3.2
+        },
+        {
+          "web_name": "Stach",
           "total_points": 38,
           "points_per_game": 2.7
         },
@@ -9567,44 +9602,24 @@
           "points_per_game": 2.8
         },
         {
-          "web_name": "Berge",
-          "total_points": 37,
-          "points_per_game": 2.5
-        },
-        {
-          "web_name": "Stach",
-          "total_points": 37,
-          "points_per_game": 2.8
-        },
-        {
-          "web_name": "Mac Allister",
-          "total_points": 37,
-          "points_per_game": 2.6
-        },
-        {
-          "web_name": "Barcola",
-          "total_points": 37,
-          "points_per_game": 3.1
-        },
-        {
           "web_name": "Gray",
           "total_points": 37,
           "points_per_game": 2.6
         },
         {
-          "web_name": "J.Murphy",
-          "total_points": 36,
-          "points_per_game": 2.6
-        },
-        {
-          "web_name": "Maddison",
-          "total_points": 36,
-          "points_per_game": 3.6
-        },
-        {
           "web_name": "George",
           "total_points": 35,
           "points_per_game": 2.3
+        },
+        {
+          "web_name": "Longstaff",
+          "total_points": 35,
+          "points_per_game": 2.9
+        },
+        {
+          "web_name": "Elanga",
+          "total_points": 35,
+          "points_per_game": 3.2
         },
         {
           "web_name": "McAtee",
@@ -9642,24 +9657,24 @@
           "points_per_game": 2.8
         },
         {
-          "web_name": "Elanga",
+          "web_name": "Fernandes",
           "total_points": 34,
-          "points_per_game": 3.4
+          "points_per_game": 2.4
         },
         {
-          "web_name": "Longstaff",
+          "web_name": "Damsgaard",
           "total_points": 33,
-          "points_per_game": 3
+          "points_per_game": 2.4
+        },
+        {
+          "web_name": "Torp",
+          "total_points": 33,
+          "points_per_game": 2.8
         },
         {
           "web_name": "Xhaka",
           "total_points": 33,
           "points_per_game": 3.3
-        },
-        {
-          "web_name": "Damsgaard",
-          "total_points": 32,
-          "points_per_game": 2.5
         },
         {
           "web_name": "Hinshelwood",
@@ -9673,13 +9688,13 @@
         },
         {
           "web_name": "N.Gonzalez",
-          "total_points": 31,
-          "points_per_game": 2.8
+          "total_points": 32,
+          "points_per_game": 2.7
         },
         {
-          "web_name": "Fernandes",
-          "total_points": 31,
-          "points_per_game": 2.4
+          "web_name": "L.Miley",
+          "total_points": 32,
+          "points_per_game": 2.3
         },
         {
           "web_name": "Andrés",
@@ -9692,14 +9707,9 @@
           "points_per_game": 2.5
         },
         {
-          "web_name": "Sakamoto",
-          "total_points": 30,
-          "points_per_game": 2.7
-        },
-        {
           "web_name": "Thomas",
           "total_points": 29,
-          "points_per_game": 2.9
+          "points_per_game": 2.6
         },
         {
           "web_name": "Christie",
@@ -9712,9 +9722,9 @@
           "points_per_game": 3.5
         },
         {
-          "web_name": "L.Miley",
+          "web_name": "Ngumoha",
           "total_points": 28,
-          "points_per_game": 2.2
+          "points_per_game": 2
         },
         {
           "web_name": "Röhl",
@@ -9722,9 +9732,9 @@
           "points_per_game": 2.2
         },
         {
-          "web_name": "Ngumoha",
+          "web_name": "Wilson",
           "total_points": 27,
-          "points_per_game": 2.1
+          "points_per_game": 1.9
         },
         {
           "web_name": "Dorgu",
@@ -9747,12 +9757,12 @@
           "points_per_game": 1.9
         },
         {
-          "web_name": "Torp",
+          "web_name": "Timber",
           "total_points": 26,
-          "points_per_game": 2.4
+          "points_per_game": 2.6
         },
         {
-          "web_name": "Timber",
+          "web_name": "Gourna-Douath",
           "total_points": 26,
           "points_per_game": 2.6
         },
@@ -9760,6 +9770,21 @@
           "web_name": "Lukić",
           "total_points": 26,
           "points_per_game": 2.4
+        },
+        {
+          "web_name": "Foden",
+          "total_points": 26,
+          "points_per_game": 2.2
+        },
+        {
+          "web_name": "Tel",
+          "total_points": 26,
+          "points_per_game": 2.6
+        },
+        {
+          "web_name": "Yarmoliuk",
+          "total_points": 25,
+          "points_per_game": 1.9
         },
         {
           "web_name": "Yalcouyé",
@@ -9777,24 +9802,9 @@
           "points_per_game": 1.8
         },
         {
-          "web_name": "Foden",
-          "total_points": 25,
-          "points_per_game": 2.3
-        },
-        {
-          "web_name": "Tel",
-          "total_points": 25,
-          "points_per_game": 2.8
-        },
-        {
           "web_name": "Ahoka",
           "total_points": 25,
           "points_per_game": 3.6
-        },
-        {
-          "web_name": "Yarmoliuk",
-          "total_points": 24,
-          "points_per_game": 2
         },
         {
           "web_name": "Palacios",
@@ -9812,9 +9822,14 @@
           "points_per_game": 2.2
         },
         {
-          "web_name": "Gourna-Douath",
+          "web_name": "J.Ramsey",
           "total_points": 24,
-          "points_per_game": 2.7
+          "points_per_game": 2.2
+        },
+        {
+          "web_name": "Jensen",
+          "total_points": 23,
+          "points_per_game": 1.9
         },
         {
           "web_name": "Maeda",
@@ -9822,14 +9837,14 @@
           "points_per_game": 1.9
         },
         {
-          "web_name": "Jensen",
+          "web_name": "Lerma",
           "total_points": 22,
           "points_per_game": 2
         },
         {
-          "web_name": "Lerma",
+          "web_name": "Crooks",
           "total_points": 22,
-          "points_per_game": 2
+          "points_per_game": 1.8
         },
         {
           "web_name": "Aaronson",
@@ -9844,11 +9859,6 @@
         {
           "web_name": "Cook",
           "total_points": 21,
-          "points_per_game": 1.8
-        },
-        {
-          "web_name": "Wilson",
-          "total_points": 21,
           "points_per_game": 1.6
         },
         {
@@ -9859,10 +9869,15 @@
         {
           "web_name": "Yirenkyi",
           "total_points": 20,
-          "points_per_game": 1.8
+          "points_per_game": 1.7
         },
         {
-          "web_name": "Crooks",
+          "web_name": "Nyoni",
+          "total_points": 20,
+          "points_per_game": 1.4
+        },
+        {
+          "web_name": "Bouaddi",
           "total_points": 20,
           "points_per_game": 1.8
         },
@@ -9877,14 +9892,24 @@
           "points_per_game": 1.4
         },
         {
+          "web_name": "Adli",
+          "total_points": 19,
+          "points_per_game": 2.4
+        },
+        {
+          "web_name": "Gboho",
+          "total_points": 19,
+          "points_per_game": 2.4
+        },
+        {
           "web_name": "Grealish",
           "total_points": 19,
           "points_per_game": 1.7
         },
         {
-          "web_name": "Bouaddi",
+          "web_name": "Cho",
           "total_points": 19,
-          "points_per_game": 1.9
+          "points_per_game": 1.6
         },
         {
           "web_name": "Lewis-Skelly",
@@ -9897,9 +9922,9 @@
           "points_per_game": 1.4
         },
         {
-          "web_name": "Gboho",
+          "web_name": "Hamer",
           "total_points": 18,
-          "points_per_game": 2.6
+          "points_per_game": 1.5
         },
         {
           "web_name": "Johnson",
@@ -9912,14 +9937,9 @@
           "points_per_game": 2.6
         },
         {
-          "web_name": "Cho",
+          "web_name": "Joelinton",
           "total_points": 18,
-          "points_per_game": 1.6
-        },
-        {
-          "web_name": "J.Ramsey",
-          "total_points": 18,
-          "points_per_game": 1.8
+          "points_per_game": 2.6
         },
         {
           "web_name": "Yates",
@@ -9942,6 +9962,11 @@
           "points_per_game": 2.8
         },
         {
+          "web_name": "Onyeka",
+          "total_points": 17,
+          "points_per_game": 1.5
+        },
+        {
           "web_name": "McNeil",
           "total_points": 17,
           "points_per_game": 1.4
@@ -9950,6 +9975,11 @@
           "web_name": "Larsson",
           "total_points": 17,
           "points_per_game": 1.7
+        },
+        {
+          "web_name": "James",
+          "total_points": 17,
+          "points_per_game": 2.8
         },
         {
           "web_name": "Andrey Santos",
@@ -9962,19 +9992,9 @@
           "points_per_game": 1.9
         },
         {
-          "web_name": "Adli",
+          "web_name": "Bergvall",
           "total_points": 16,
-          "points_per_game": 2.3
-        },
-        {
-          "web_name": "Onyeka",
-          "total_points": 16,
-          "points_per_game": 1.6
-        },
-        {
-          "web_name": "Nyoni",
-          "total_points": 16,
-          "points_per_game": 1.2
+          "points_per_game": 2
         },
         {
           "web_name": "Rashford",
@@ -9982,9 +10002,9 @@
           "points_per_game": 2.1
         },
         {
-          "web_name": "Bergvall",
-          "total_points": 15,
-          "points_per_game": 2.1
+          "web_name": "Gelhardt",
+          "total_points": 14,
+          "points_per_game": 2
         },
         {
           "web_name": "Koumas",
@@ -10002,14 +10022,14 @@
           "points_per_game": 1.6
         },
         {
+          "web_name": "Kroupi.Jr",
+          "total_points": 13,
+          "points_per_game": 1.4
+        },
+        {
           "web_name": "Mason-Clark",
           "total_points": 13,
           "points_per_game": 1.3
-        },
-        {
-          "web_name": "Gelhardt",
-          "total_points": 13,
-          "points_per_game": 2.2
         },
         {
           "web_name": "Amad",
@@ -10017,24 +10037,9 @@
           "points_per_game": 1.6
         },
         {
-          "web_name": "Joelinton",
-          "total_points": 13,
-          "points_per_game": 2.2
-        },
-        {
-          "web_name": "Kroupi.Jr",
-          "total_points": 12,
-          "points_per_game": 1.5
-        },
-        {
           "web_name": "Touré",
           "total_points": 12,
           "points_per_game": 1.7
-        },
-        {
-          "web_name": "Hamer",
-          "total_points": 11,
-          "points_per_game": 1
         },
         {
           "web_name": "Philogene",
@@ -10067,19 +10072,24 @@
           "points_per_game": 1.2
         },
         {
+          "web_name": "Kevin",
+          "total_points": 10,
+          "points_per_game": 1.2
+        },
+        {
           "web_name": "Kovačić",
           "total_points": 10,
           "points_per_game": 1.7
         },
         {
+          "web_name": "Brooks",
+          "total_points": 9,
+          "points_per_game": 0.9
+        },
+        {
           "web_name": "Barco",
           "total_points": 9,
           "points_per_game": 1.5
-        },
-        {
-          "web_name": "Kevin",
-          "total_points": 9,
-          "points_per_game": 1.3
         },
         {
           "web_name": "Matusiwa",
@@ -10092,7 +10102,12 @@
           "points_per_game": 0.9
         },
         {
-          "web_name": "Brooks",
+          "web_name": "Kulusevski",
+          "total_points": 9,
+          "points_per_game": 1
+        },
+        {
+          "web_name": "Cairney",
           "total_points": 8,
           "points_per_game": 0.9
         },
@@ -10100,11 +10115,6 @@
           "web_name": "Baleba",
           "total_points": 8,
           "points_per_game": 2
-        },
-        {
-          "web_name": "Kulusevski",
-          "total_points": 8,
-          "points_per_game": 1
         },
         {
           "web_name": "Diarra",
@@ -10122,14 +10132,14 @@
           "points_per_game": 1.8
         },
         {
-          "web_name": "Cairney",
-          "total_points": 7,
-          "points_per_game": 0.9
-        },
-        {
           "web_name": "Núñez",
           "total_points": 7,
           "points_per_game": 2.3
+        },
+        {
+          "web_name": "Bamba",
+          "total_points": 7,
+          "points_per_game": 1
         },
         {
           "web_name": "Fofana",
@@ -10150,16 +10160,6 @@
           "web_name": "Millar",
           "total_points": 6,
           "points_per_game": 3
-        },
-        {
-          "web_name": "James",
-          "total_points": 6,
-          "points_per_game": 1.2
-        },
-        {
-          "web_name": "Bamba",
-          "total_points": 6,
-          "points_per_game": 1
         },
         {
           "web_name": "Hudson-Odoi",
@@ -10207,6 +10207,11 @@
           "points_per_game": 1
         },
         {
+          "web_name": "Bahoya",
+          "total_points": 4,
+          "points_per_game": 1
+        },
+        {
           "web_name": "Allan",
           "total_points": 4,
           "points_per_game": 1
@@ -10228,11 +10233,6 @@
         },
         {
           "web_name": "McAteer",
-          "total_points": 3,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "Bahoya",
           "total_points": 3,
           "points_per_game": 1
         },
@@ -10262,12 +10262,27 @@
           "points_per_game": 1
         },
         {
+          "web_name": "Zepa",
+          "total_points": 2,
+          "points_per_game": 1
+        },
+        {
+          "web_name": "Ángel",
+          "total_points": 2,
+          "points_per_game": 0.7
+        },
+        {
           "web_name": "Mouzakitis",
           "total_points": 2,
           "points_per_game": 1
         },
         {
           "web_name": "Gruev",
+          "total_points": 2,
+          "points_per_game": 1
+        },
+        {
+          "web_name": "McConnell",
           "total_points": 2,
           "points_per_game": 1
         },
@@ -10307,22 +10322,7 @@
           "points_per_game": 0.5
         },
         {
-          "web_name": "Zepa",
-          "total_points": 1,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "Ángel",
-          "total_points": 1,
-          "points_per_game": 0.5
-        },
-        {
           "web_name": "Chiesa",
-          "total_points": 1,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "McConnell",
           "total_points": 1,
           "points_per_game": 1
         },
@@ -10340,8 +10340,18 @@
       "FWD": [
         {
           "web_name": "Haaland",
-          "total_points": 101,
-          "points_per_game": 6.7
+          "total_points": 114,
+          "points_per_game": 7.1
+        },
+        {
+          "web_name": "Calvert-Lewin",
+          "total_points": 83,
+          "points_per_game": 5.2
+        },
+        {
+          "web_name": "Evanilson",
+          "total_points": 82,
+          "points_per_game": 5.1
         },
         {
           "web_name": "N.Jackson",
@@ -10349,9 +10359,9 @@
           "points_per_game": 5.8
         },
         {
-          "web_name": "Evanilson",
-          "total_points": 80,
-          "points_per_game": 5.3
+          "web_name": "Isak",
+          "total_points": 76,
+          "points_per_game": 5.1
         },
         {
           "web_name": "Barry",
@@ -10359,19 +10369,9 @@
           "points_per_game": 4.9
         },
         {
-          "web_name": "Isak",
-          "total_points": 74,
-          "points_per_game": 5.3
-        },
-        {
           "web_name": "McBurnie",
           "total_points": 73,
           "points_per_game": 5.2
-        },
-        {
-          "web_name": "Calvert-Lewin",
-          "total_points": 72,
-          "points_per_game": 4.8
         },
         {
           "web_name": "Kostoulas",
@@ -10389,14 +10389,19 @@
           "points_per_game": 7.8
         },
         {
-          "web_name": "Delap",
+          "web_name": "Thomas-Asante",
+          "total_points": 47,
+          "points_per_game": 2.9
+        },
+        {
+          "web_name": "Thiago",
           "total_points": 46,
           "points_per_game": 3.5
         },
         {
-          "web_name": "Thomas-Asante",
-          "total_points": 45,
-          "points_per_game": 3
+          "web_name": "Delap",
+          "total_points": 46,
+          "points_per_game": 3.5
         },
         {
           "web_name": "Emersonn",
@@ -10405,8 +10410,8 @@
         },
         {
           "web_name": "Muniz",
-          "total_points": 42,
-          "points_per_game": 3.2
+          "total_points": 44,
+          "points_per_game": 3.1
         },
         {
           "web_name": "Isidor",
@@ -10414,14 +10419,14 @@
           "points_per_game": 3.2
         },
         {
-          "web_name": "Thiago",
-          "total_points": 41,
-          "points_per_game": 3.4
-        },
-        {
           "web_name": "Strand Larsen",
           "total_points": 40,
           "points_per_game": 3.3
+        },
+        {
+          "web_name": "Solanke",
+          "total_points": 37,
+          "points_per_game": 2.5
         },
         {
           "web_name": "Mateta",
@@ -10429,14 +10434,9 @@
           "points_per_game": 5.1
         },
         {
-          "web_name": "Solanke",
-          "total_points": 35,
-          "points_per_game": 2.5
-        },
-        {
           "web_name": "Marmoush",
-          "total_points": 34,
-          "points_per_game": 2.4
+          "total_points": 35,
+          "points_per_game": 2.3
         },
         {
           "web_name": "Brobbey",
@@ -10444,9 +10444,19 @@
           "points_per_game": 3.7
         },
         {
+          "web_name": "Gonzalo",
+          "total_points": 29,
+          "points_per_game": 1.9
+        },
+        {
           "web_name": "Osula",
           "total_points": 29,
           "points_per_game": 2.6
+        },
+        {
+          "web_name": "Fernandez-Pardo",
+          "total_points": 29,
+          "points_per_game": 3.2
         },
         {
           "web_name": "Emegha",
@@ -10454,19 +10464,14 @@
           "points_per_game": 4.7
         },
         {
-          "web_name": "Gonzalo",
-          "total_points": 28,
-          "points_per_game": 2
+          "web_name": "Cherif",
+          "total_points": 25,
+          "points_per_game": 2.1
         },
         {
           "web_name": "Wissa",
           "total_points": 25,
-          "points_per_game": 1.8
-        },
-        {
-          "web_name": "Cherif",
-          "total_points": 24,
-          "points_per_game": 2.2
+          "points_per_game": 1.7
         },
         {
           "web_name": "Igor Jesus",
@@ -10479,14 +10484,14 @@
           "points_per_game": 1.8
         },
         {
-          "web_name": "Fernandez-Pardo",
-          "total_points": 22,
-          "points_per_game": 2.8
-        },
-        {
           "web_name": "Awoniyi",
           "total_points": 21,
           "points_per_game": 2.3
+        },
+        {
+          "web_name": "Nmecha",
+          "total_points": 21,
+          "points_per_game": 1.5
         },
         {
           "web_name": "Wilson",
@@ -10495,11 +10500,6 @@
         },
         {
           "web_name": "Flemming",
-          "total_points": 20,
-          "points_per_game": 1.5
-        },
-        {
-          "web_name": "Nmecha",
           "total_points": 20,
           "points_per_game": 1.5
         },
@@ -10544,6 +10544,11 @@
           "points_per_game": 2.2
         },
         {
+          "web_name": "Ansah",
+          "total_points": 10,
+          "points_per_game": 2.5
+        },
+        {
           "web_name": "Rodríguez",
           "total_points": 8,
           "points_per_game": 1
@@ -10575,11 +10580,6 @@
         },
         {
           "web_name": "Jebbison",
-          "total_points": 3,
-          "points_per_game": 1
-        },
-        {
-          "web_name": "Ansah",
           "total_points": 3,
           "points_per_game": 1
         },
