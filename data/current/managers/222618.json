@@ -227,18 +227,18 @@
     },
     {
       "event": 16,
-      "points": 40,
-      "total_points": 955,
-      "rank": 5314585,
-      "rank_sort": 5315414,
-      "overall_rank": 805409,
-      "percentile_rank": 50,
-      "overall_rank_percentage": "7",
+      "points": 67,
+      "total_points": 982,
+      "rank": 5005670,
+      "rank_sort": 5006392,
+      "overall_rank": 855299,
+      "percentile_rank": 45,
+      "overall_rank_percentage": "8",
       "bank": 9,
       "value": 1025,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 9
+      "points_on_bench": 10
     }
   ],
   "past": [
@@ -2376,8 +2376,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 362,
@@ -2394,8 +2394,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 6,
+        "minutes": 90
       },
       {
         "element": 115,
@@ -2403,8 +2403,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": true,
-        "points": 0,
-        "minutes": 0
+        "points": 14,
+        "minutes": 86
       },
       {
         "element": 598,
@@ -2430,8 +2430,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 15,
@@ -2439,8 +2439,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 82
       },
       {
         "element": 154,
@@ -2493,8 +2493,8 @@
         "multiplier": 0,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 1,
+        "minutes": 90
       },
       {
         "element": 295,
