@@ -242,12 +242,12 @@
     },
     {
       "event": 17,
-      "points": 50,
-      "total_points": 1034,
-      "rank": 3969376,
-      "rank_sort": 3971927,
-      "overall_rank": 958647,
-      "percentile_rank": 35,
+      "points": 66,
+      "total_points": 1050,
+      "rank": 4102516,
+      "rank_sort": 4104745,
+      "overall_rank": 922518,
+      "percentile_rank": 40,
       "overall_rank_percentage": "8",
       "bank": 0,
       "value": 1026,
@@ -2528,8 +2528,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 362,
@@ -2582,8 +2582,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 2,
+        "minutes": 90
       },
       {
         "element": 15,
@@ -2591,8 +2591,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 6,
+        "minutes": 90
       },
       {
         "element": 154,
@@ -2600,8 +2600,8 @@
         "multiplier": 1,
         "is_captain": false,
         "is_vice_captain": false,
-        "points": 0,
-        "minutes": 0
+        "points": 6,
+        "minutes": 90
       },
       {
         "element": 411,
