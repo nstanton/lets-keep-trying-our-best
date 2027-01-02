@@ -269,6 +269,21 @@
       "event_transfers": 0,
       "event_transfers_cost": 0,
       "points_on_bench": 17
+    },
+    {
+      "event": 19,
+      "points": 0,
+      "total_points": 1178,
+      "rank": 7171559,
+      "rank_sort": 7204606,
+      "overall_rank": 174698,
+      "percentile_rank": 65,
+      "overall_rank_percentage": "2",
+      "bank": 0,
+      "value": 1042,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 2
     }
   ],
   "past": [
@@ -330,6 +345,11 @@
       "name": "bboost",
       "time": "2026-11-21T15:11:39.415638Z",
       "event": 12
+    },
+    {
+      "name": "freehit",
+      "time": "2026-12-29T22:18:56.817200Z",
+      "event": 19
     }
   ],
   "picks_by_event": {
@@ -2798,9 +2818,326 @@
         "points": 3,
         "minutes": 90
       }
+    ],
+    "19": [
+      {
+        "element": 1,
+        "position": 1,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 534,
+        "position": 2,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 115,
+        "position": 3,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 7,
+        "minutes": 18
+      },
+      {
+        "element": 4,
+        "position": 4,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 480,
+        "position": 5,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 366,
+        "position": 6,
+        "multiplier": 2,
+        "is_captain": true,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 124,
+        "position": 7,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 1,
+        "minutes": 18
+      },
+      {
+        "element": 368,
+        "position": 8,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 165,
+        "position": 9,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 106,
+        "position": 10,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 411,
+        "position": 11,
+        "multiplier": 1,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 497,
+        "position": 12,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 381,
+        "position": 13,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      },
+      {
+        "element": 598,
+        "position": 14,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 2,
+        "minutes": 90
+      },
+      {
+        "element": 259,
+        "position": 15,
+        "multiplier": 0,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "points": 0,
+        "minutes": 0
+      }
     ]
   },
   "transfers": [
+    {
+      "element_in": 165,
+      "element_in_cost": 78,
+      "element_out": 346,
+      "element_out_cost": 66,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T17:07:49.855302Z"
+    },
+    {
+      "element_in": 480,
+      "element_in_cost": 79,
+      "element_out": 12,
+      "element_out_cost": 94,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T17:07:49.855162Z"
+    },
+    {
+      "element_in": 346,
+      "element_in_cost": 66,
+      "element_out": 379,
+      "element_out_cost": 90,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T15:06:10.214509Z"
+    },
+    {
+      "element_in": 381,
+      "element_in_cost": 48,
+      "element_out": 613,
+      "element_out_cost": 44,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T15:06:10.214391Z"
+    },
+    {
+      "element_in": 12,
+      "element_in_cost": 94,
+      "element_out": 15,
+      "element_out_cost": 69,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T15:06:10.214281Z"
+    },
+    {
+      "element_in": 598,
+      "element_in_cost": 46,
+      "element_out": 334,
+      "element_out_cost": 53,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T15:06:10.214139Z"
+    },
+    {
+      "element_in": 106,
+      "element_in_cost": 80,
+      "element_out": 346,
+      "element_out_cost": 65,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T01:37:31.179402Z"
+    },
+    {
+      "element_in": 259,
+      "element_in_cost": 38,
+      "element_out": 533,
+      "element_out_cost": 53,
+      "entry": 241051,
+      "event": 19,
+      "time": "2027-01-01T01:37:31.179247Z"
+    },
+    {
+      "element_in": 379,
+      "element_in_cost": 91,
+      "element_out": 26,
+      "element_out_cost": 75,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-30T21:34:50.554300Z"
+    },
+    {
+      "element_in": 15,
+      "element_in_cost": 69,
+      "element_out": 367,
+      "element_out_cost": 70,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-30T21:34:50.554192Z"
+    },
+    {
+      "element_in": 613,
+      "element_in_cost": 44,
+      "element_out": 127,
+      "element_out_cost": 51,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-30T21:34:50.554046Z"
+    },
+    {
+      "element_in": 26,
+      "element_in_cost": 75,
+      "element_out": 166,
+      "element_out_cost": 69,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.043388Z"
+    },
+    {
+      "element_in": 346,
+      "element_in_cost": 65,
+      "element_out": 79,
+      "element_out_cost": 65,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.043288Z"
+    },
+    {
+      "element_in": 127,
+      "element_in_cost": 51,
+      "element_out": 156,
+      "element_out_cost": 66,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.043187Z"
+    },
+    {
+      "element_in": 367,
+      "element_in_cost": 70,
+      "element_out": 68,
+      "element_out_cost": 67,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.043075Z"
+    },
+    {
+      "element_in": 368,
+      "element_in_cost": 69,
+      "element_out": 40,
+      "element_out_cost": 79,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.042973Z"
+    },
+    {
+      "element_in": 533,
+      "element_in_cost": 53,
+      "element_out": 566,
+      "element_out_cost": 52,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.042868Z"
+    },
+    {
+      "element_in": 534,
+      "element_in_cost": 42,
+      "element_out": 173,
+      "element_out_cost": 39,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.042760Z"
+    },
+    {
+      "element_in": 497,
+      "element_in_cost": 38,
+      "element_out": 496,
+      "element_out_cost": 45,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.042647Z"
+    },
+    {
+      "element_in": 1,
+      "element_in_cost": 62,
+      "element_out": 385,
+      "element_out_cost": 51,
+      "entry": 241051,
+      "event": 19,
+      "time": "2026-12-29T22:22:54.042495Z"
+    },
     {
       "element_in": 156,
       "element_in_cost": 66,
